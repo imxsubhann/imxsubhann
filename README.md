@@ -10,7 +10,7 @@
 
 ## 👋 About Me
 
-- 🎓 BS Information Technology graduate — networking background, currently transitioning into **DevOps**
+- 🎓 BS Information Technology graduate in networking background, currently transitioning into **DevOps**
 - ✅ Learned **Git/GitHub, Docker fundamentals, and Jenkins CI/CD concepts** through the KodeKloud DevOps Mastery Specialization
 - 🔭 Currently learning **Kubernetes → Terraform → AWS**, followed by **Ansible & Python**
 - 🌱 Documenting my #100DaysOfDevOps journey publicly on GitHub and LinkedIn
